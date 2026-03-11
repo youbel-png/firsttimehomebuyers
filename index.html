@@ -321,7 +321,20 @@
       font-size: 3rem; margin-bottom: 1rem; color: var(--green);
     }
     #thankYou h3 { font-size: 1.4rem; margin-bottom: 0.5rem; }
-    #thankYou p { color: var(--gray-light); }
+    #thankYou p { color: var(--gray-light); margin-bottom: 1.5rem; }
+    #thankYou .download-btn {
+      display: inline-block;
+      background: var(--green);
+      color: var(--white);
+      padding: 0.85rem 2rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: opacity 0.2s;
+      margin-top: 0.5rem;
+    }
+    #thankYou .download-btn:hover { opacity: 0.9; }
 
     /* FACEBOOK CTA */
     .fb-section {
@@ -537,7 +550,8 @@
         <div id="thankYou">
           <div class="ty-icon">&#10003;</div>
           <h3>You're In!</h3>
-          <p>Check your email — your guide is on the way. We'll also reach out to see if you have any questions.</p>
+          <p>Your guide is ready! Click below to download it now. We'll also reach out to see if you have any questions.</p>
+          <a href="/florida-fthb-guide.pdf" download class="download-btn">⬇️ Download Your Free Guide</a>
         </div>
       </div>
     </div>
