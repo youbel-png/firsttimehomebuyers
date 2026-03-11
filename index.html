@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Florida First-Time Homebuyer Guide | Free Download</title>
+  <meta name="description" content="Free guide for first-time homebuyers in Florida. Learn about down payment assistance, grants, and how to buy your first home with confidence.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy: #0B1D3A;
+      --navy-light: #122A4F;
+      --navy-lighter: #1A3660;
+      --blue: #2563EB;
+      --blue-light: #3B82F6;
+      --blue-glow: rgba(37, 99, 235, 0.3);
+      --green: #10B981;
+      --green-bg: rgba(16, 185, 129, 0.1);
+      --white: #FFFFFF;
+      --off-white: #F1F5F9;
+      --gray: #94A3B8;
+      --gray-light: #CBD5E1;
+      --yellow: #FBBF24;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      color: var(--white);
+      line-height: 1.6;
+      background: var(--navy);
+    }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+    .highlight { color: var(--blue-light); }
+    .highlight-green { color: var(--green); }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(11, 29, 58, 0.95);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--navy-lighter);
+      padding: 1rem 2rem;
+    }
+    .nav-inner {
+      max-width: 1100px; margin: 0 auto;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .nav-brand {
+      font-weight: 800; font-size: 1.1rem;
+      color: var(--white); text-decoration: none;
+    }
+    .nav-brand span { color: var(--blue-light); }
+    .nav-cta {
+      background: var(--blue); color: var(--white);
+      padding: 0.6rem 1.4rem; border-radius: 8px;
+      text-decoration: none; font-weight: 600; font-size: 0.85rem;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--blue-light); }
+
+    /* HERO */
+    .hero {
+      padding: 8rem 2rem 5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      background: radial-gradient(ellipse at center top, var(--blue-glow), transparent 60%);
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-block;
+      background: var(--green-bg);
+      color: var(--green);
+      padding: 0.4rem 1rem;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(16, 185, 129, 0.2);
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--gray-light);
+      max-width: 600px;
+      margin: 0 auto 2.5rem;
+    }
+    .hero-cta {
+      display: inline-block;
+      background: var(--blue);
+      color: var(--white);
+      padding: 1rem 2.5rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: all 0.2s;
+      box-shadow: 0 4px 20px var(--blue-glow);
+    }
+    .hero-cta:hover { background: var(--blue-light); transform: translateY(-2px); }
+
+    /* SOCIAL PROOF */
+    .social-proof {
+      padding: 3rem 2rem;
+      border-top: 1px solid var(--navy-lighter);
+      border-bottom: 1px solid var(--navy-lighter);
+      background: var(--navy-light);
+    }
+    .proof-grid {
+      display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap;
+      max-width: 800px; margin: 0 auto;
+    }
+    .proof-item { text-align: center; }
+    .proof-number {
+      font-size: 2rem; font-weight: 900; color: var(--blue-light);
+    }
+    .proof-label {
+      font-size: 0.8rem; color: var(--gray); text-transform: uppercase;
+      letter-spacing: 1px; margin-top: 0.25rem;
+    }
+
+    /* WHAT YOU'LL LEARN */
+    .learn {
+      padding: 5rem 2rem;
+    }
+    .section-label {
+      text-transform: uppercase; letter-spacing: 2px;
+      font-size: 0.75rem; color: var(--blue-light); font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+    .section-title {
+      font-size: clamp(1.8rem, 3.5vw, 2.4rem);
+      font-weight: 800; margin-bottom: 1rem;
+    }
+    .section-sub {
+      color: var(--gray-light); font-size: 1.05rem;
+      max-width: 600px; margin-bottom: 3rem;
+    }
+    .learn-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .learn-card {
+      background: var(--navy-light);
+      border: 1px solid var(--navy-lighter);
+      border-radius: 12px;
+      padding: 2rem;
+      transition: border-color 0.2s;
+    }
+    .learn-card:hover { border-color: var(--blue); }
+    .learn-icon {
+      font-size: 2rem; margin-bottom: 1rem;
+    }
+    .learn-card h3 {
+      font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;
+    }
+    .learn-card p {
+      color: var(--gray); font-size: 0.9rem; line-height: 1.6;
+    }
+
+    /* MYTHS */
+    .myths {
+      padding: 5rem 2rem;
+      background: var(--navy-light);
+    }
+    .myth-list {
+      max-width: 700px; margin: 0 auto;
+      display: flex; flex-direction: column; gap: 1.25rem;
+    }
+    .myth-item {
+      background: var(--navy);
+      border: 1px solid var(--navy-lighter);
+      border-radius: 12px;
+      padding: 1.5rem 2rem;
+    }
+    .myth-false {
+      display: inline-block;
+      background: rgba(239, 68, 68, 0.15);
+      color: #EF4444;
+      font-size: 0.7rem; font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .myth-item h3 {
+      font-size: 1rem; font-weight: 700; margin-bottom: 0.4rem;
+    }
+    .myth-item p {
+      color: var(--gray); font-size: 0.9rem;
+    }
+
+    /* ABOUT */
+    .about {
+      padding: 5rem 2rem;
+    }
+    .about-layout {
+      display: flex; gap: 3rem; align-items: center;
+      max-width: 900px; margin: 0 auto;
+    }
+    .about-img {
+      width: 250px; height: 250px;
+      border-radius: 16px;
+      object-fit: cover; object-position: top;
+      flex-shrink: 0;
+      border: 2px solid var(--navy-lighter);
+    }
+    .about-text h3 {
+      font-size: 1.5rem; font-weight: 800; margin-bottom: 0.25rem;
+    }
+    .about-role {
+      color: var(--blue-light); font-size: 0.9rem; font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    .about-text p {
+      color: var(--gray-light); font-size: 0.95rem; margin-bottom: 0.75rem;
+    }
+    .about-creds {
+      display: flex; gap: 1.5rem; margin-top: 1.25rem; flex-wrap: wrap;
+    }
+    .cred {
+      display: flex; align-items: center; gap: 0.4rem;
+      font-size: 0.8rem; color: var(--gray);
+    }
+    .cred-icon { color: var(--green); }
+
+    /* LEAD FORM */
+    .lead-section {
+      padding: 5rem 2rem;
+      background: var(--navy-light);
+    }
+    .lead-card {
+      max-width: 550px; margin: 0 auto;
+      background: var(--navy);
+      border: 1px solid var(--navy-lighter);
+      border-radius: 16px;
+      padding: 3rem;
+      text-align: center;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.3);
+    }
+    .lead-card h2 {
+      font-size: 1.8rem; font-weight: 800; margin-bottom: 0.5rem;
+    }
+    .lead-card .lead-sub {
+      color: var(--gray); font-size: 0.95rem; margin-bottom: 2rem;
+    }
+    .form-group {
+      margin-bottom: 1rem; text-align: left;
+    }
+    .form-group label {
+      display: block; font-size: 0.8rem; font-weight: 600;
+      margin-bottom: 0.4rem; color: var(--gray-light);
+    }
+    .form-group input {
+      width: 100%; padding: 0.85rem 1rem;
+      background: var(--navy-light);
+      border: 1px solid var(--navy-lighter);
+      border-radius: 8px;
+      color: var(--white);
+      font-size: 0.95rem;
+      font-family: inherit;
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus {
+      outline: none;
+      border-color: var(--blue);
+    }
+    .form-group input::placeholder { color: #64748B; }
+    .consent-group { margin-top: 0.5rem; }
+    .consent-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      cursor: pointer;
+      font-size: 0.75rem;
+      color: var(--gray);
+      line-height: 1.4;
+    }
+    .consent-label input[type="checkbox"] {
+      margin-top: 2px; flex-shrink: 0;
+      width: 16px; height: 16px;
+      accent-color: var(--blue-light);
+      cursor: pointer;
+    }
+    .form-submit {
+      width: 100%; padding: 1rem;
+      background: var(--blue);
+      color: var(--white);
+      border: none; border-radius: 10px;
+      font-size: 1.05rem; font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+      margin-top: 0.5rem;
+      font-family: inherit;
+    }
+    .form-submit:hover { background: var(--blue-light); }
+    .form-note {
+      font-size: 0.7rem; color: var(--gray);
+      margin-top: 1rem; text-align: center;
+    }
+    #thankYou { display: none; text-align: center; padding: 2rem 0; }
+    #thankYou .ty-icon {
+      font-size: 3rem; margin-bottom: 1rem; color: var(--green);
+    }
+    #thankYou h3 { font-size: 1.4rem; margin-bottom: 0.5rem; }
+    #thankYou p { color: var(--gray-light); }
+
+    /* FACEBOOK CTA */
+    .fb-section {
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    .fb-section p {
+      color: var(--gray-light); margin-bottom: 1.5rem; font-size: 1rem;
+    }
+    .fb-btn {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      background: #1877F2; color: var(--white);
+      padding: 0.85rem 2rem; border-radius: 10px;
+      text-decoration: none; font-weight: 700; font-size: 1rem;
+      transition: opacity 0.2s;
+    }
+    .fb-btn:hover { opacity: 0.9; }
+    .fb-btn svg { width: 20px; height: 20px; fill: currentColor; }
+
+    /* FOOTER */
+    footer {
+      padding: 3rem 2rem;
+      border-top: 1px solid var(--navy-lighter);
+      text-align: center;
+    }
+    .footer-name { font-weight: 700; margin-bottom: 0.25rem; }
+    .footer-info { color: var(--gray); font-size: 0.8rem; line-height: 1.8; }
+    .footer-info a { color: var(--gray); }
+    .footer-copy {
+      color: var(--gray); font-size: 0.7rem;
+      margin-top: 1.5rem; opacity: 0.6;
+    }
+
+    /* ANIMATIONS */
+    .fade-in {
+      opacity: 0; transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .about-layout { flex-direction: column; text-align: center; }
+      .about-img { width: 180px; height: 180px; }
+      .about-creds { justify-content: center; }
+      .proof-grid { gap: 2rem; }
+      .lead-card { padding: 2rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">Florida <span>First-Time Homebuyers</span></a>
+      <a href="#download" class="nav-cta">Get Free Guide</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">100% Free Guide - No Strings Attached</div>
+      <h1>Buying Your First Home in Florida <span class="highlight">Doesn't Have to Be Confusing</span></h1>
+      <p>Download the free guide that breaks down everything first-time buyers need to know — from down payment assistance programs to closing costs, in plain English.</p>
+      <a href="#download" class="hero-cta">Download the Free Guide</a>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF -->
+  <section class="social-proof">
+    <div class="proof-grid">
+      <div class="proof-item">
+        <div class="proof-number">500+</div>
+        <div class="proof-label">Families Helped</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-number">20+</div>
+        <div class="proof-label">Years Experience</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-number">5.0</div>
+        <div class="proof-label">Zillow Rating</div>
+      </div>
+      <div class="proof-item">
+        <div class="proof-number">$0</div>
+        <div class="proof-label">Down Payment Possible</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT YOU'LL LEARN -->
+  <section class="learn">
+    <div class="container">
+      <div class="section-label">What's Inside the Guide</div>
+      <h2 class="section-title">Everything You Need to <span class="highlight">Buy With Confidence</span></h2>
+      <p class="section-sub">No jargon, no fluff — just the real information that helps you make smart decisions.</p>
+      <div class="learn-grid">
+        <div class="learn-card fade-in">
+          <div class="learn-icon">&#127968;</div>
+          <h3>Down Payment Assistance Programs</h3>
+          <p>Florida has programs that cover part or all of your down payment. Most first-time buyers don't even know they exist. We break down exactly which ones you qualify for.</p>
+        </div>
+        <div class="learn-card fade-in">
+          <div class="learn-icon">&#128176;</div>
+          <h3>Grants You Can Actually Get</h3>
+          <p>Federal, state, and local grants that don't have to be paid back. We show you how to find them and what the requirements are — income limits, credit scores, all of it.</p>
+        </div>
+        <div class="learn-card fade-in">
+          <div class="learn-icon">&#128200;</div>
+          <h3>Credit Score Roadmap</h3>
+          <p>What score you actually need (it's lower than you think), how to improve it fast, and which loan programs are the most forgiving for first-time buyers.</p>
+        </div>
+        <div class="learn-card fade-in">
+          <div class="learn-icon">&#128221;</div>
+          <h3>The Step-by-Step Process</h3>
+          <p>From pre-approval to closing day — every step explained so you know exactly what's happening, when, and what to expect. No surprises.</p>
+        </div>
+        <div class="learn-card fade-in">
+          <div class="learn-icon">&#128274;</div>
+          <h3>Closing Costs Decoded</h3>
+          <p>What you'll actually pay at closing, which fees are negotiable, and strategies to get the seller to cover your costs (yes, it's possible).</p>
+        </div>
+        <div class="learn-card fade-in">
+          <div class="learn-icon">&#9888;&#65039;</div>
+          <h3>Costly Mistakes to Avoid</h3>
+          <p>The 7 most expensive mistakes first-time buyers make in Florida — and exactly how to avoid every single one of them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MYTHS -->
+  <section class="myths">
+    <div class="container">
+      <div class="section-label">Myths Busted</div>
+      <h2 class="section-title" style="text-align:center;">Stop Believing These <span style="color:#EF4444;">Lies</span></h2>
+      <p class="section-sub" style="text-align:center; margin: 0 auto 3rem;">The internet is full of bad advice. Here's the truth.</p>
+      <div class="myth-list">
+        <div class="myth-item fade-in">
+          <div class="myth-false">Myth</div>
+          <h3>"You need 20% down to buy a home"</h3>
+          <p>Most first-time buyers put down 3-3.5%. Some programs offer 0% down. The 20% rule is decades outdated.</p>
+        </div>
+        <div class="myth-item fade-in">
+          <div class="myth-false">Myth</div>
+          <h3>"You need perfect credit"</h3>
+          <p>FHA loans accept scores as low as 580. VA loans have no minimum. Your credit doesn't have to be perfect — it just has to be workable.</p>
+        </div>
+        <div class="myth-item fade-in">
+          <div class="myth-false">Myth</div>
+          <h3>"Renting is cheaper than buying"</h3>
+          <p>In most Florida markets, a mortgage payment is comparable to — or less than — rent. Plus you're building equity instead of paying someone else's.</p>
+        </div>
+        <div class="myth-item fade-in">
+          <div class="myth-false">Myth</div>
+          <h3>"I should wait for prices to drop"</h3>
+          <p>Florida home prices have risen nearly every year for the last decade. Waiting costs more than acting. The best time to buy is when you're ready.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <div class="container">
+      <div class="about-layout fade-in">
+        <img src="youbel.png" alt="Youbel Montesino" class="about-img">
+        <div class="about-text">
+          <h3>Youbel Montesino</h3>
+          <div class="about-role">Licensed Broker | USMC Veteran | Title Agent</div>
+          <p>I've helped hundreds of first-time homebuyers navigate the process — from finding down payment assistance to closing on their dream home.</p>
+          <p>I created this guide because I was tired of seeing first-time buyers get overwhelmed, overpay, or miss out on programs they qualified for. You deserve better information.</p>
+          <div class="about-creds">
+            <div class="cred"><span class="cred-icon">&#10003;</span> 20+ Years Experience</div>
+            <div class="cred"><span class="cred-icon">&#10003;</span> 5.0 Zillow Rating</div>
+            <div class="cred"><span class="cred-icon">&#10003;</span> USMC Veteran</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEAD FORM -->
+  <section class="lead-section" id="download">
+    <div class="container">
+      <div class="lead-card">
+        <h2>Get Your Free Guide</h2>
+        <p class="lead-sub">Enter your info below and we'll send you the complete Florida First-Time Homebuyer Guide.</p>
+        <form id="leadForm" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="John Smith" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group consent-group">
+            <label class="consent-label">
+              <input type="checkbox" id="consent" required>
+              <span>I agree to be contacted by call, text, and email regarding homebuying information. Msg & data rates may apply.</span>
+            </label>
+          </div>
+          <button type="submit" class="form-submit">Send Me the Guide</button>
+          <p class="form-note">Free. No spam. Just real help from a real person.</p>
+        </form>
+        <div id="thankYou">
+          <div class="ty-icon">&#10003;</div>
+          <h3>You're In!</h3>
+          <p>Check your email — your guide is on the way. We'll also reach out to see if you have any questions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACEBOOK CTA -->
+  <section class="fb-section">
+    <div class="container">
+      <div class="section-label">Join the Community</div>
+      <h2 class="section-title" style="text-align:center; margin-bottom: 0.75rem;">Get Tips, Updates & Live Q&A</h2>
+      <p>Join hundreds of first-time buyers in our Facebook group for weekly tips, market updates, and live sessions.</p>
+      <a href="https://www.facebook.com/FLHBS" target="_blank" rel="noopener" class="fb-btn">
+        <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        Follow Us on Facebook
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-name">Florida First-Time Homebuyers</div>
+      <div class="footer-info">
+        Youbel Montesino | Licensed Broker<br>
+        <a href="tel:9546084838">(954) 608-4838</a><br>
+        Serving all of South Florida
+      </div>
+      <div class="footer-copy">&copy; 2026 Florida First-Time Homebuyers. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Form submit
+    async function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      try {
+        const resp = await fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: document.getElementById('name').value,
+            phone: document.getElementById('phone').value,
+            email: document.getElementById('email').value,
+          }),
+        });
+        if (!resp.ok) throw new Error('Submit failed');
+      } catch (err) {
+        console.error(err);
+      }
+      e.target.style.display = 'none';
+      document.getElementById('thankYou').style.display = 'block';
+    }
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
